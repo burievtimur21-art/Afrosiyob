@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru-RU">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="theme-color" content="#09367E">
+	<meta name="description" content="Обзор Afrosiyob Hotel — бизнес-отель в 5 минутах от аэропорта Ташкента. 100 номеров, 3 конференц-зала, бассейн, SPA, ресторан.">
+	<title>Обзор — Afrosiyob Hotel, гостиница рядом с аэропортом Ташкент</title>
+	<link rel="stylesheet" href="styles.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+	<header class="header">
+		<div class="header-top">
+			<div class="container header-inner">
+				<a href="index.html" class="logo" aria-label="Afrosiyob Hotel — на главную">
+					<img src="assets/logo.png" alt="Afrosiyob Hotel" width="180" height="60" onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+					<span class="logo-text" style="display:none;font-family:'Montserrat',sans-serif;font-size:1.5rem;font-weight:600;color:#09367E;">Afrosiyob <small style="display:block;font-size:0.6rem;font-weight:400;">HOTEL</small></span>
+				</a>
+				<div class="header-right">
+					<button type="button" class="menu-toggle" aria-label="Меню">
+						<span></span><span></span><span></span>
+					</button>
+					<div class="reservation-phone">
+						<span class="label" data-i18n="header_reservation_label">Служба резервации</span>
+						<a href="tel:+998555190005" class="phone">+99855 519 00 05</a>
+					</div>
+					<div class="header-buttons-wrapper">
+						<a href="https://yandex.ru/maps/?rtext=41.257889%2C69.281006~41.311151%2C69.279737&rtt=auto" target="_blank" rel="noopener noreferrer" class="btn-reservation btn-header-route" data-i18n="btn_route">Построить маршрут</a>
+						<button type="button" class="btn-reservation open-booking" aria-label="Резервация" data-i18n="header_reservation">Резервация</button>
+					</div>
+				</div>
+			</div>
+		</div>
+		<nav class="nav" id="main-nav">
+			<div class="container">
+				<ul class="nav-list">
+					<li><a href="index.html" data-i18n="nav.home">Главная</a></li>
+					<li><a href="rooms.html" data-i18n="nav.rooms">Номера</a></li>
+					<li><a href="overview.html" class="nav-current" data-i18n="nav.overview">Обзор</a></li>
+					<li><a href="conferences.html" data-i18n="nav.conferences">Конференция</a></li>
+					<li><a href="spa.html" data-i18n="nav.spa">Спа и фитнес</a></li>
+					<li><a href="restaurants.html" data-i18n="nav.restaurant">Ресторан</a></li>
+					<li><a href="index.html#contacts" data-i18n="nav.contacts">Контакты</a></li>
+					<li class="lang-item">
+						<div class="lang-switcher" id="lang-switcher">
+							<button type="button" class="lang-btn" aria-label="Язык" aria-haspopup="true" aria-expanded="false" id="lang-btn"><img id="lang-flag" class="lang-flag-img" src="https://flagcdn.com/24x18/ru.png" alt="RU"> <span id="lang-current">RU</span> ▼</button>
+							<div class="lang-dropdown" id="lang-dropdown" hidden>
+								<button type="button" data-lang="uz"><img class="lang-flag-img" src="https://flagcdn.com/24x18/uz.png" alt=""> O'zbek</button>
+								<button type="button" data-lang="ru"><img class="lang-flag-img" src="https://flagcdn.com/24x18/ru.png" alt=""> Русский</button>
+								<button type="button" data-lang="en"><img class="lang-flag-img" src="https://flagcdn.com/24x18/gb.png" alt=""> English</button>
+								<button type="button" data-lang="zh"><img class="lang-flag-img" src="https://flagcdn.com/24x18/cn.png" alt=""> 中文</button>
+							</div>
+						</div>
+					</li>
+				</ul>
+			</div>
+		</nav>
+	</header>
+
+	<main class="page-main">
+		<section class="hero">
+			<div class="container">
+				<h1 class="hero-title" data-i18n="nav.overview">Обзор</h1>
+				<div class="hero-content">
+					<p data-i18n="hero_intro">Afrosiyob Hotel — современный бизнес-отель в Ташкенте, расположенный всего в 5 минутах (1 км) от международного аэропорта. Идеальный выбор для деловых поездок, конференций, транзитных гостей и корпоративных клиентов.</p>
+					<p data-i18n="about_p1">Afrosiyob Hotel — это гостиница с развитой инфраструктурой для бизнеса и комфортного отдыха. Мы предлагаем сочетание удобного расположения, современного сервиса и функциональных пространств для мероприятий.</p>
+					<p data-i18n="about_p2">Отель ориентирован преимущественно на деловых гостей, корпоративные мероприятия и международные визиты.</p>
+				</div>
+
+				<h2 class="gallery-section-title">Лобби</h2>
+				<div class="gallery-grid">
+					<div class="gallery-item"><span class="room-placeholder"></span></div>
+					<div class="gallery-item"><span class="room-placeholder"></span></div>
+					<div class="gallery-item"><span class="room-placeholder"></span></div>
+				</div>
+
+				<h2 class="gallery-section-title" data-i18n="nav.rooms">Номера</h2>
+				<div class="gallery-grid">
+					<div class="gallery-item"><span class="room-placeholder"></span></div>
+					<div class="gallery-item"><span class="room-placeholder"></span></div>
+					<div class="gallery-item"><span class="room-placeholder"></span></div>
+					<div class="gallery-item"><span class="room-placeholder"></span></div>
+				</div>
+
+				<h2 class="gallery-section-title" data-i18n="nav.restaurant">Ресторан</h2>
+				<div class="gallery-grid">
+					<div class="gallery-item"><span class="room-placeholder"></span></div>
+					<div class="gallery-item"><span class="room-placeholder"></span></div>
+				</div>
+
+				<h2 class="gallery-section-title" data-i18n="nav.spa">Спа и фитнес</h2>
+				<div class="gallery-grid">
+					<div class="gallery-item"><span class="room-placeholder"></span></div>
+					<div class="gallery-item"><span class="room-placeholder"></span></div>
+				</div>
+
+				<h2 class="gallery-section-title" data-i18n="nav.conferences">Конференция</h2>
+				<div class="gallery-grid">
+					<div class="gallery-item"><span class="room-placeholder"></span></div>
+					<div class="gallery-item"><span class="room-placeholder"></span></div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="footer" id="contacts">
+		<div class="footer-top-line"></div>
+		<nav class="footer-nav">
+			<div class="container">
+				<ul>
+					<li><a href="index.html" data-i18n="nav.home">Главная</a></li>
+					<li><a href="rooms.html" data-i18n="nav.rooms">Номера</a></li>
+					<li><a href="overview.html" data-i18n="nav.overview">Обзор</a></li>
+					<li><a href="conferences.html" data-i18n="nav.conferences">Конференция</a></li>
+					<li><a href="spa.html" data-i18n="nav.spa">Спа и фитнес</a></li>
+					<li><a href="restaurants.html" data-i18n="nav.restaurant">Ресторан</a></li>
+					<li><a href="index.html#contacts" data-i18n="nav.contacts">Контакты</a></li>
+				</ul>
+			</div>
+		</nav>
+		<div class="footer-main">
+			<div class="footer-info">
+				<h3>ПОЛЕЗНАЯ ИНФОРМАЦИЯ</h3>
+				<ul>
+					<li><a href="#">Визовая поддержка</a></li>
+					<li><a href="#">Адрес и карта</a></li>
+					<li><a href="#">Достопримечательности Ташкента</a></li>
+					<li><a href="#">Обзоры на Tripadvisor.com</a></li>
+				</ul>
+			</div>
+			<div class="footer-bell" aria-hidden="true"></div>
+			<div class="footer-contacts">
+				<h3>Контакты</h3>
+				<p class="address">Abdulla Kahhar ko'chasi 150A, 100022, Toshkent</p>
+				<p><a href="tel:+998555190005">+99855 519 00 05</a></p>
+				<p><a href="mailto:info@afrosiyob.uz">info@afrosiyob.uz</a></p>
+			</div>
+		</div>
+		<div class="footer-bottom">
+			<div class="footer-social">
+				<a href="#" aria-label="Instagram">📷</a>
+				<a href="#" aria-label="Facebook">f</a>
+				<a href="#" aria-label="Telegram">✈</a>
+			</div>
+			<div class="footer-brand">
+				<img src="assets/logo.png" alt="Afrosiyob Hotel" class="footer-logo" width="120" height="40" onerror="this.style.display='none';this.nextElementSibling.style.display='inline';"><span class="footer-logo-text" style="display:none;">Afrosiyob Hotel</span>
+				<span class="copyright">© 2025 Все права защищены.</span>
+			</div>
+			<div class="footer-design">
+				<div>Разработано студией</div>
+				<div class="studio">ORANGE-DESIGN</div>
+			</div>
+		</div>
+	</footer>
+	<script src="translations.js"></script>
+	<script src="script.js"></script>
+</body>
+</html>
